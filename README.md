@@ -13,6 +13,15 @@ App de acompanhamento de treinos (Expo / React Native), em português, com visua
 - **Progresso**: calendário, recordes, conquistas, medidas, fotos de evolução e peso.
 - **Identidade visual**: foto de perfil, 12 cores, 6 fundos, 5 fontes, 3 estilos de destaque e 8 temas prontos.
 
+## Baixar e instalar no celular (Android)
+
+1. No celular, abra a página **Releases** deste repositório (lado direito da página inicial) e baixe o `Forja.apk` da versão mais recente.
+   O arquivo também está na pasta [`apk/`](apk/Forja.apk) do repositório.
+2. Abra o arquivo baixado e permita "instalar apps desta fonte" quando o Android pedir.
+3. Pronto: o app funciona sozinho, sem precisar do PC. Requer Android 7.0 ou mais novo (64 bits).
+
+> O repositório é privado: para baixar pelo celular, entre na sua conta do GitHub no navegador do celular (ou no app do GitHub).
+
 ## Rodar
 
 ```bash
